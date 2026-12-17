@@ -3,6 +3,60 @@
     src: url("/bhs_elearning_certification_template/static/src/fonts/Merriweather-Italic.ttf");
 }
 
+// Odoo 20 certificate markup uses o_survey_certification and o_layout_modern.
+.o_survey_certification.o_layout_modern[class*="o_color_bhs_"] {
+    .bhs_certificate_table {
+        width: 100%;
+        height: 100%;
+        border-collapse: collapse;
+        color: #546f39;
+        text-align: center;
+    }
+
+    .bhs_certificate_top {
+        height: 35%;
+        vertical-align: bottom;
+    }
+
+    .bhs_certificate_top h1 {
+        font-family: "merriweather-regular", serif;
+        font-size: 48pt;
+        margin: 0 0 8mm;
+    }
+
+    .bhs_certificate_top h2 {
+        font-family: "merriweather-italic", serif;
+        font-size: 24pt;
+        color: #b59435;
+        margin: 0;
+    }
+
+    .bhs_certificate_body {
+        height: 45%;
+        vertical-align: middle;
+        font-family: "poppins-regular", sans-serif;
+        font-size: 16pt;
+    }
+
+    .bhs_certificate_name {
+        font-family: "greatvibes-regular", cursive;
+        font-size: 52pt;
+        color: #b59435;
+        margin: 6mm 0;
+    }
+
+    .bhs_certificate_footer {
+        height: 20%;
+        vertical-align: middle;
+        font-family: "poppins-regular", sans-serif;
+        font-size: 13pt;
+    }
+
+    .bhs_certificate_footer span + span {
+        margin-left: 18mm;
+    }
+}
+
 @font-face {
     font-family: "merriweather-regular";
     src: url("/bhs_elearning_certification_template/static/src/fonts/Merriweather-Regular.ttf");

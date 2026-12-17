@@ -6,7 +6,7 @@
     'author': 'Bac Ha Software',
     'website': 'https://bachasoftware.com',
     'maintainer': 'Bac Ha Software',
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'category': 'eLearning',
     'sequence': 101,
     'summary': 'Custom eLearning Certification Template',
@@ -15,6 +15,7 @@
     'depends': ['survey','website_slides'],
     'data': [
         'views/survey_report_templates.xml',
+        'views/survey_reports.xml',
     ],
     'assets': {
         'web.report_assets_common': [
