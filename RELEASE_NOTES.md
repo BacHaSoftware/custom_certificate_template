@@ -5,12 +5,12 @@ Version: `20.0.1.0.1`
 
 ## Changes
 
-Adapt QWeb and survey report; rename bhs_certificate to modern_bhs and migrate stored selections.
+Adapt QWeb and survey report; rename bhs_certificate to modern_bhs. No data migration: Odoo 20 is a fresh install.
 
 ## Verification
 
-BHS/core PDFs and PDF after simulated legacy-selection migration rendered on CE/EE. Complete Free suite: 203 tests per CE/EE edition; zero test failures or errors.
+BHS/core PDFs rendered on CE/EE. Complete Free suite: 203 tests per CE/EE edition; zero test failures or errors.
 
 ## Limits
 
-Real v19 database and completed exam unverified; PDF fixture passes with threshold zero.
+Completed exam unverified; PDF fixture passes with threshold zero.
