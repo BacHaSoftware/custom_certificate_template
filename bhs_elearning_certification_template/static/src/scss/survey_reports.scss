@@ -3,8 +3,8 @@
     src: url("/bhs_elearning_certification_template/static/src/fonts/Merriweather-Italic.ttf");
 }
 
-// Odoo 20 certificate markup uses o_survey_certification and o_layout_modern.
-.o_survey_certification.o_layout_modern[class*="o_color_bhs_"] {
+// Odoo 20 splits bhs_certificate into layout_template=bhs and layout_color=certificate.
+.o_survey_certification.o_layout_bhs {
     .bhs_certificate_table {
         width: 100%;
         height: 100%;
