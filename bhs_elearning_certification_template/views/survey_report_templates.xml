@@ -2,10 +2,10 @@
     <data>
         <template id="certification_report_view_general_inherit" inherit_id="survey.certification_report_view_general">
             <xpath expr="//table[@t-if=&quot;layout_template == 'modern'&quot;]" position="before">
-                <img t-if="layout_template == 'modern' and layout_color == 'bhs'"
+                <img t-if="layout_template == 'bhs'"
                      src="/bhs_elearning_certification_template/static/src/img/certification_bg_bhs.png"
                      style="position: absolute; z-index: 0; width: 100%; height: 208mm; top: 0; left: 0;"/>
-                <table t-if="layout_template == 'modern' and layout_color == 'bhs'" class="bhs_certificate_table"
+                <table t-if="layout_template == 'bhs'" class="bhs_certificate_table"
                        style="position: relative; z-index: 1;">
                     <tr>
                         <td class="bhs_certificate_top">
@@ -29,9 +29,6 @@
                         </td>
                     </tr>
                 </table>
-            </xpath>
-            <xpath expr="//table[@t-if=&quot;layout_template == 'modern'&quot;]" position="attributes">
-                <attribute name="t-if">layout_template == 'modern' and layout_color != 'bhs'</attribute>
             </xpath>
         </template>
     </data>

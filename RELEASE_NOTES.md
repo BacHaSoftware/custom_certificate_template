@@ -5,7 +5,7 @@ Version: `20.0.1.0.1`
 
 ## Changes
 
-Adapt QWeb and survey report; rename bhs_certificate to modern_bhs. No data migration: Odoo 20 is a fresh install.
+Adapt QWeb and survey report; keep layout key bhs_certificate. No data migration: Odoo 20 is a fresh install.
 
 ## Verification
 

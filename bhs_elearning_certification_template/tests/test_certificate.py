@@ -5,8 +5,8 @@ from odoo.tests import TransactionCase, tagged
 class TestCertificate(TransactionCase):
     def test_custom_layout_and_report_action_are_available(self):
         survey = self.env['survey.survey'].create({'title': 'Market Certificate Survey'})
-        survey.certification_report_layout = 'modern_bhs'
-        self.assertEqual(survey.certification_report_layout, 'modern_bhs')
+        survey.certification_report_layout = 'bhs_certificate'
+        self.assertEqual(survey.certification_report_layout, 'bhs_certificate')
         action = self.env.ref('bhs_elearning_certification_template.bhs_certification_report')
         self.assertEqual(action.model, 'survey.user_input')
         self.assertEqual(action.report_name, 'survey.certification_report_view')
