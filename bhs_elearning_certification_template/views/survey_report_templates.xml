@@ -4,7 +4,7 @@
             <xpath expr="//table[@t-if=&quot;layout_template == 'modern'&quot;]" position="before">
                 <img t-if="layout_template == 'bhs'"
                      src="/bhs_elearning_certification_template/static/src/img/certification_bg_bhs.png"
-                     style="position: absolute; z-index: 0; width: 295mm; height: 208mm; top: -10mm; left: -10mm;"/>
+                     style="position: absolute; z-index: 0; width: 297.2mm; height: 210mm; top: -10mm; left: -10mm;"/>
                 <table t-if="layout_template == 'bhs'" class="bhs_certificate_table"
                        style="position: relative; z-index: 1;">
                     <tr>
@@ -16,7 +16,8 @@
                     <tr>
                         <td class="bhs_certificate_body">
                             <p>This is to certify that</p>
-                            <div class="bhs_certificate_name" t-out="user_input.partner_id.name or user_input.email or ''"/>
+                            <t t-set="participant_name" t-value="user_input.partner_id.name or user_input.email or ''"/>
+                            <div t-attf-class="bhs_certificate_name #{len(participant_name) &gt; 20 and 'bhs_certificate_name_long' or ''}" t-out="participant_name"/>
                             <p t-if="user_input.scoring_success">has successfully completed the course
                                 <strong t-field="user_input.survey_id.display_name"/>
                                 offered by <span t-field="user_input.env.company.display_name"/>.</p>

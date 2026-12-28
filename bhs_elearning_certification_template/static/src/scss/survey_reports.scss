@@ -5,12 +5,27 @@
 
 // Odoo 20 splits bhs_certificate into layout_template=bhs and layout_color=certificate.
 .o_survey_certification.o_layout_bhs {
+    // "certificate" is not a core report color, so .o_bg_color would paint the page black.
+    background-color: #ffffff;
+
     .bhs_certificate_table {
         width: 100%;
         height: 100%;
+        table-layout: fixed;
         border-collapse: collapse;
         color: #546f39;
         text-align: center;
+        word-wrap: break-word;
+
+        // Keep every line between the shapes drawn on both sides of the background.
+        td {
+            padding: 0 35mm;
+        }
+
+        // Same reset as core .table-borderless: wkhtmltopdf draws solid 0-width borders as hairlines.
+        tbody, tr, td {
+            border: 0 none;
+        }
     }
 
     .bhs_certificate_top {
@@ -42,7 +57,13 @@
         font-family: "greatvibes-regular", cursive;
         font-size: 52pt;
         color: #b59435;
-        margin: 6mm 0;
+        line-height: 1.1;
+        margin: 9.7mm 0;
+
+        // Two lines at most for long names, so the certificate stays on one page.
+        &.bhs_certificate_name_long {
+            font-size: 36pt;
+        }
     }
 
     .bhs_certificate_footer {
@@ -77,10 +98,6 @@
     font-family: "greatvibes-regular";
     src: url("/bhs_elearning_certification_template/static/src/fonts/GreatVibes-Regular.ttf");
     font-weight: normal;
-}
-@font-face {
-    font-family: Lobster;
-    src: url("/bh_custom_certification_template/static/src/fonts/Lobster-Regular.ttf") format("truetype");
 }
 
 
