@@ -46,7 +46,7 @@ Please contact us if you are looking for a solution for customizing your certifi
 
 <div align="left">
   <a href="https://github.com/BacHaSoftware/archive_contact">
-    <img src="/bhs_elearning_certification_template/static/description/banner.gif" alt="Setting">
+    <img src="/bhs_elearning_certification_template/static/description/banner.png" alt="Setting">
   </a>
 </div>
 
@@ -55,9 +55,16 @@ Please contact us if you are looking for a solution for customizing your certifi
 🌟 <code>Customize Certificate Template</code>: Customize the certificate template according to your company's template, making your certificate more eye-catching and professional.
 
 <div align="left">
-    <div align="center"><code>Customize Certificate Template</code></div>
+    <div align="center"><code>Select the certificate template</code></div>
     <a href="https://github.com/BacHaSoftware/custom_certificate_template">
-        <img src="/bhs_elearning_certification_template/static/description/imgs/screen/template.png" alt="Template">
+        <img src="/bhs_elearning_certification_template/static/description/imgs/screen/crop_1.png" alt="Template">
+    </a>
+</div>
+
+<div align="left">
+    <div align="center"><code>Certificate issued with the selected template</code></div>
+    <a href="https://github.com/BacHaSoftware/custom_certificate_template">
+        <img src="/bhs_elearning_certification_template/static/description/imgs/screen/crop_2.png" alt="Template">
     </a>
 </div>
 
